@@ -1,6 +1,6 @@
 # SimpleCSS for BetterNCM
 
-一个为 BetterNCM 设计的轻量级自定义 CSS 注入插件。
+一个为 [BetterNCM](https://github.com/std-microblock/chromatic/tree/v2) 设计的轻量级自定义 CSS 注入插件。
 
 本项目部分使用了 Google Gemini 进行了代码的撰写。
 
